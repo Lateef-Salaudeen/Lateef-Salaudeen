@@ -30,4 +30,4 @@ IT Support Specialist and cybersecurity learner in Nigeria, studying BSc Compute
 
 ## Contact
 
-LinkedIn: (link coming soon)
+LinkedIn: [Lateef Salaudeen](https://www.linkedin.com/in/lateef-salaudeen-46a590172)

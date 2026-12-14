@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Lateef Salaudeen 👋
 
-<!--
-**Lateef-Salaudeen/Lateef-Salaudeen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Support Specialist and cybersecurity learner in Nigeria, studying BSc Computer Science at University of the People.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- IT support and troubleshooting
+- Networking and Python tools
+- Cybersecurity labs
+- AI response evaluation
+- SQL and data analytics (learning)
+
+## Featured project
+
+**Subnet Calculator (Python)**: a command-line tool that shows network address, subnet mask, broadcast address and usable hosts. See [Python-Projects](https://github.com/Lateef-Salaudeen/Python-Projects).
+
+## Certifications and training
+
+- Google IT Support
+- Google Cybersecurity
+- Linux Essentials
+- Oracle Database 10g
+- LinkedIn Learning: Windows, Active Directory, PowerShell, subnetting, CompTIA A+ prep
+
+## Goals
+
+- AI evaluator and AI engineering roles
+- Cybersecurity expertise
+- Scholarships and remote work
+
+## Contact
+
+LinkedIn: (link coming soon)

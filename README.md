@@ -10,9 +10,14 @@ IT Support Specialist and cybersecurity learner in Nigeria, studying BSc Compute
 - AI response evaluation
 - SQL and data analytics (learning)
 
-## Featured project
+## My projects
 
-**Subnet Calculator (Python)**: a command-line tool that shows network address, subnet mask, broadcast address and usable hosts. See [Python-Projects](https://github.com/Lateef-Salaudeen/Python-Projects).
+- [IT-Support-Knowledge-Base](https://github.com/Lateef-Salaudeen/IT-Support-Knowledge-Base): step-by-step troubleshooting guides (blue screen, printer, no internet, password reset, slow PC, drivers)
+- [Python-Projects](https://github.com/Lateef-Salaudeen/Python-Projects): subnet calculator, password strength checker and failed login analyzer
+- [Cybersecurity-Labs](https://github.com/Lateef-Salaudeen/Cybersecurity-Labs): study notes on password security and phishing awareness
+- [AI-Evaluation-Portfolio](https://github.com/Lateef-Salaudeen/AI-Evaluation-Portfolio): a scoring rubric and examples of evaluating AI answers
+- [SQL-Practice](https://github.com/Lateef-Salaudeen/SQL-Practice): an IT helpdesk tickets database with 10 practice queries
+- [Data-Analytics](https://github.com/Lateef-Salaudeen/Data-Analytics): a pandas analysis of helpdesk ticket data (practice data)
 
 ## Certifications and training
 
